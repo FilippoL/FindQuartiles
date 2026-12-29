@@ -1,12 +1,8 @@
-Introduction
-============
+# FindQuartiles
 
-As I was learning how to find quartiles of given datasets and hen drawing a box
-diagram of them. I though why not writing a program that does it for me? Is this
-not what being programmers is about?  
-I made this simple python programs that, given it a numerical dataset, it will
-retrieve some information’s about it.  
-See next paragraph.
+While learning to find the quartiles of a data set and draw its box plot, I thought: why not write a program that does it for me? Is that not what being a programmer is about?
+
+This small Python program takes a numeric data set and prints its sorted values, median and first and third quartiles (it does not draw the plot). Written in December 2018.
 
 Example
 =======
@@ -34,3 +30,14 @@ Upper half is : [521.0, 521.0, 541.0, 541.0, 541.0, 541.0, 1541.0, 1541.0,
 The first quartile is : 15.0
 
 The third quartile is : 541.0
+
+Run
+===
+
+Python 3, no dependencies.
+
+```
+python program.py
+```
+
+Type one number per line and `quit` to finish. Only whole non-negative numbers are accepted.
