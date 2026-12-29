@@ -34,3 +34,18 @@ Upper half is : [521.0, 521.0, 541.0, 541.0, 541.0, 541.0, 1541.0, 1541.0,
 The first quartile is : 15.0
 
 The third quartile is : 541.0
+
+Run
+===
+
+Python 3, no dependencies.
+
+```
+python program.py
+```
+
+Type one number per line and `quit` to finish. Only whole non-negative numbers are accepted.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
